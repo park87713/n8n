@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. Compose drives the actual UI colours; this is
+         mainly for the splash/window background and system bars. -->
+    <style name="Theme.DeliveryNotes" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Used by BriefActivity so the popup floats over whatever app is showing. -->
+    <style name="Theme.DeliveryNotes.Transparent" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

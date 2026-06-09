@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">배달 메모</string>
+    <string name="overlay_channel_name">플로팅 버튼</string>
+    <string name="overlay_running_title">배달 메모 실행 중</string>
+    <string name="overlay_running_text">버튼을 눌러 이 위치의 메모를 확인하세요</string>
+</resources>
